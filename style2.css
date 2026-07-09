@@ -1,0 +1,1831 @@
+/*==========================================
+                NAVBAR
+==========================================*/
+
+@media (max-width:991px){
+
+    .custom-navbar{
+
+        padding:12px 0;
+
+    }
+
+    .logo{
+
+        font-size:28px;
+
+    }
+
+    .navbar-toggler{
+
+        border:none;
+
+        padding:8px 10px;
+
+    }
+
+    .navbar-toggler:focus{
+
+        box-shadow:none;
+
+    }
+
+    .navbar-collapse{
+
+        margin-top:15px;
+
+        background:#111;
+
+        padding:25px;
+
+        border-radius:18px;
+
+    }
+
+    .navbar-nav{
+
+        align-items:center;
+
+        gap:10px;
+
+    }
+
+    .navbar-nav .nav-link{
+
+        font-size:17px;
+
+        padding:12px 0;
+
+    }
+
+    .contact-btn{
+
+        width:220px;
+
+        justify-content:center;
+
+        margin:15px auto 0 !important;
+
+    }
+
+}
+
+/*==========================================
+            HERO SECTION RESPONSIVE
+==========================================*/
+
+/* Laptop */
+@media (max-width:1199px){
+
+    .hero{
+        padding:120px 0 80px;
+    }
+
+    .hero-title{
+        font-size:60px;
+    }
+
+    .hero-text{
+        font-size:30px;
+    }
+
+    .hero-description{
+        font-size:17px;
+        max-width:550px;
+    }
+
+    .hero-image img{
+        max-width:430px;
+    }
+
+}
+
+/* Tablet */
+
+@media (max-width:991px){
+
+    .hero{
+        padding:110px 0 70px;
+    }
+
+    .hero .row{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .hero-content{
+        margin-top:40px;
+    }
+
+    .hero-title{
+        font-size:50px;
+    }
+
+    .hero-text{
+        font-size:28px;
+    }
+
+    .hero-description{
+        max-width:650px;
+        margin:20px auto;
+        font-size:16px;
+    }
+
+    .hero-buttons{
+        display:flex;
+        justify-content:center;
+        gap:15px;
+        flex-wrap:wrap;
+    }
+
+    .hero-social{
+        display:flex;
+        justify-content:center;
+        gap:18px;
+        margin-top:25px;
+    }
+
+    .hero-image img{
+        width:380px;
+        max-width:100%;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width:767px){
+
+    .hero{
+        padding:90px 0 50px;
+    }
+
+    .hero-subtitle{
+        font-size:18px;
+    }
+
+    .hero-title{
+        font-size:38px;
+        line-height:1.2;
+    }
+
+    .hero-text{
+        font-size:22px;
+    }
+
+    .hero-description{
+        font-size:15px;
+        line-height:1.8;
+        padding:0 10px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+    .hero-buttons .btn{
+        width:240px;
+    }
+
+    .hero-social{
+        justify-content:center;
+        gap:15px;
+    }
+
+    .hero-social a{
+        width:48px;
+        height:48px;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        font-size:18px;
+    }
+
+    .hero-image img{
+        width:290px;
+        max-width:100%;
+        margin-bottom:20px;
+    }
+
+}
+
+/* Small Mobile */
+
+@media (max-width:575px){
+
+    .hero{
+        padding:80px 0 40px;
+    }
+
+    .hero-title{
+        font-size:32px;
+    }
+
+    .hero-text{
+        font-size:20px;
+    }
+
+    .hero-description{
+        font-size:14px;
+    }
+
+    .hero-image img{
+        width:230px;
+    }
+
+    .hero-buttons .btn{
+        width:100%;
+        max-width:220px;
+    }
+
+}
+
+/*==========================================
+                ABOUT SECTION
+==========================================*/
+
+/*============= Laptop =============*/
+
+@media (max-width:1199px){
+
+    .about{
+
+        padding:100px 0;
+
+    }
+
+    .about-image img{
+
+        max-width:400px;
+
+        margin:auto;
+
+    }
+
+    .about-content h2{
+
+        font-size:42px;
+
+    }
+
+}
+
+
+/*============= Tablet =============*/
+
+@media (max-width:991px){
+
+    .about{
+
+        padding:90px 0;
+
+        text-align:center;
+
+    }
+
+    .about .row{
+
+        row-gap:50px;
+
+    }
+
+    .about-image{
+
+        display:flex;
+
+        justify-content:center;
+
+    }
+
+    .about-image img{
+
+        width:360px;
+
+        max-width:100%;
+
+    }
+
+    .about-content{
+
+        text-align:center;
+
+    }
+
+    .about-content h2{
+
+        font-size:38px;
+
+    }
+
+    .about-content p{
+
+        max-width:650px;
+
+        margin:20px auto;
+
+    }
+
+    .about-buttons{
+
+        display:flex;
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+        gap:15px;
+
+        margin-top:30px;
+
+    }
+
+}
+
+
+/*============= Mobile =============*/
+
+@media (max-width:767px){
+
+    .about{
+
+        padding:70px 0;
+
+    }
+
+    .about-heading{
+
+        margin-bottom:40px;
+
+    }
+
+    .about-icon{
+
+        width:70px;
+
+        height:70px;
+
+        margin:auto;
+
+    }
+
+    .about-icon i{
+
+        font-size:28px;
+
+    }
+
+    .section-title{
+
+        font-size:32px;
+
+    }
+
+    .about-image img{
+
+        width:280px;
+
+    }
+
+    .about-content h2{
+
+        font-size:30px;
+
+    }
+
+    .about-content p{
+
+        font-size:15px;
+
+        line-height:1.8;
+
+    }
+
+    .about-card{
+
+        padding:25px 15px;
+
+    }
+
+    .about-card h3{
+
+        font-size:28px;
+
+    }
+
+    .about-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .about-buttons a{
+
+        width:240px;
+
+        justify-content:center;
+
+    }
+
+}
+
+
+/*============= Small Mobile =============*/
+
+@media (max-width:575px){
+
+    .about{
+
+        padding:60px 0;
+
+    }
+
+    .about-image img{
+
+        width:230px;
+
+    }
+
+    .section-title{
+
+        font-size:28px;
+
+    }
+
+    .section-subtitle{
+
+        font-size:15px;
+
+    }
+
+    .about-content h2{
+
+        font-size:26px;
+
+    }
+
+    .about-content p{
+
+        font-size:14px;
+
+    }
+
+    .about-card{
+
+        margin-bottom:15px;
+
+    }
+
+    .about-buttons a{
+
+        width:100%;
+
+        max-width:230px;
+
+    }
+
+}
+
+/*==========================================
+            EDUCATION SECTION
+==========================================*/
+
+/*============ Laptop ============*/
+
+@media (max-width:1199px){
+
+    .education{
+
+        padding:100px 0;
+
+    }
+
+    .timeline-content{
+
+        padding:30px;
+
+    }
+
+}
+
+
+/*============ Tablet ============*/
+
+@media (max-width:991px){
+
+    .education{
+
+        padding:90px 0;
+
+    }
+
+    .education-heading{
+
+        text-align:center;
+
+        margin-bottom:60px;
+
+    }
+
+    .education-heading h2{
+
+        font-size:38px;
+
+    }
+
+    .education-heading p{
+
+        max-width:650px;
+
+        margin:auto;
+
+    }
+
+    .timeline::before{
+
+        left:25px;
+
+    }
+
+    .timeline-item{
+
+        width:100%;
+
+        padding-left:70px;
+
+        padding-right:0;
+
+        margin-bottom:40px;
+
+    }
+
+    .timeline-item.left,
+    .timeline-item.right{
+
+        left:0;
+
+    }
+
+    .timeline-item::before{
+
+        left:13px !important;
+
+    }
+
+}
+
+
+/*============ Mobile ============*/
+
+@media (max-width:767px){
+
+    .education{
+
+        padding:70px 0;
+
+    }
+
+    .education-top{
+
+        height:70px;
+
+    }
+
+    .education-heading h2{
+
+        font-size:30px;
+
+    }
+
+    .education-heading p{
+
+        font-size:15px;
+
+    }
+
+    .education-icon{
+
+        width:70px;
+
+        height:70px;
+
+    }
+
+    .education-icon i{
+
+        font-size:28px;
+
+    }
+
+    .timeline{
+
+        margin-top:40px;
+
+    }
+
+    .timeline::before{
+
+        left:20px;
+
+    }
+
+    .timeline-item{
+
+        padding-left:60px;
+
+    }
+
+    .timeline-item::before{
+
+        width:18px;
+
+        height:18px;
+
+        left:11px !important;
+
+    }
+
+    .timeline-content{
+
+        padding:22px;
+
+    }
+
+    .timeline-year{
+
+        font-size:14px;
+
+    }
+
+    .timeline-content h3{
+
+        font-size:22px;
+
+    }
+
+    .timeline-content h5{
+
+        font-size:16px;
+
+    }
+
+    .timeline-content p{
+
+        font-size:14px;
+
+        line-height:1.8;
+
+    }
+
+}
+
+
+/*============ Small Mobile ============*/
+
+@media (max-width:575px){
+
+    .education{
+
+        padding:60px 0;
+
+    }
+
+    .education-heading h2{
+
+        font-size:26px;
+
+    }
+
+    .education-heading p{
+
+        font-size:14px;
+
+    }
+
+    .education-icon{
+
+        width:60px;
+
+        height:60px;
+
+    }
+
+    .education-icon i{
+
+        font-size:24px;
+
+    }
+
+    .timeline-item{
+
+        padding-left:50px;
+
+    }
+
+    .timeline::before{
+
+        left:18px;
+
+    }
+
+    .timeline-item::before{
+
+        left:9px !important;
+
+    }
+
+    .timeline-content{
+
+        padding:18px;
+
+    }
+
+    .timeline-content h3{
+
+        font-size:20px;
+
+    }
+
+}
+
+/*==========================================
+                SKILLS SECTION
+==========================================*/
+
+/*============= Laptop =============*/
+
+@media (max-width:1199px){
+
+    .skills{
+
+        padding:100px 0;
+
+    }
+
+    .skills-grid{
+
+        gap:18px;
+
+    }
+
+    .skill-card{
+
+        padding:25px 20px;
+
+    }
+
+}
+
+
+/*============= Tablet =============*/
+
+@media (max-width:991px){
+
+    .skills{
+
+        padding:90px 0;
+
+    }
+
+    .skills-heading{
+
+        text-align:center;
+
+        margin-bottom:50px;
+
+    }
+
+    .skills-heading h2{
+
+        font-size:38px;
+
+    }
+
+    .skills-heading p{
+
+        max-width:650px;
+
+        margin:15px auto 0;
+
+    }
+
+    .skills-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        margin-top:40px;
+
+        gap:20px;
+
+    }
+
+    .skill-item{
+
+        margin-bottom:22px;
+
+    }
+
+}
+
+
+/*============= Mobile =============*/
+
+@media (max-width:767px){
+
+    .skills{
+
+        padding:70px 0;
+
+    }
+
+    .skills-divider{
+
+        height:70px;
+
+    }
+
+    .skills-heading h2{
+
+        font-size:30px;
+
+    }
+
+    .skills-heading p{
+
+        font-size:15px;
+
+        line-height:1.8;
+
+    }
+
+    .skills-icon{
+
+        width:70px;
+
+        height:70px;
+
+    }
+
+    .skills-icon i{
+
+        font-size:28px;
+
+    }
+
+    .skill-info h6{
+
+        font-size:16px;
+
+    }
+
+    .skill-info span{
+
+        font-size:14px;
+
+    }
+
+    .skill-bar{
+
+        height:10px;
+
+    }
+
+    .skills-grid{
+
+        grid-template-columns:1fr;
+
+        gap:18px;
+
+        margin-top:35px;
+
+    }
+
+    .skill-card{
+
+        padding:25px 20px;
+
+    }
+
+    .skill-card h4{
+
+        font-size:20px;
+
+    }
+
+    .skill-card p{
+
+        font-size:14px;
+
+    }
+
+}
+
+
+/*============= Small Mobile =============*/
+
+@media (max-width:575px){
+
+    .skills{
+
+        padding:60px 0;
+
+    }
+
+    .skills-heading h2{
+
+        font-size:26px;
+
+    }
+
+    .skills-heading p{
+
+        font-size:14px;
+
+    }
+
+    .skills-icon{
+
+        width:60px;
+
+        height:60px;
+
+    }
+
+    .skills-icon i{
+
+        font-size:24px;
+
+    }
+
+    .skill-card{
+
+        padding:20px 15px;
+
+    }
+
+    .skill-card i{
+
+        font-size:28px;
+
+    }
+
+    .skill-card h4{
+
+        font-size:18px;
+
+    }
+
+}
+
+
+/*==========================================
+                RESUME SECTION
+==========================================*/
+
+/*============= Laptop =============*/
+
+@media (max-width:1199px){
+
+    .resume{
+
+        padding:100px 0;
+
+    }
+
+}
+
+
+/*============= Tablet =============*/
+
+@media (max-width:991px){
+
+    .resume{
+
+        padding:90px 0;
+
+        text-align:center;
+
+    }
+
+    .resume-heading{
+
+        margin-bottom:50px;
+
+    }
+
+    .resume-heading h2{
+
+        font-size:38px;
+
+    }
+
+    .resume-heading p{
+
+        max-width:650px;
+
+        margin:15px auto 0;
+
+    }
+
+    .resume-image{
+
+        margin-bottom:40px;
+
+    }
+
+    .resume-image img{
+
+        width:380px;
+
+        max-width:100%;
+
+        margin:auto;
+
+    }
+
+    .resume-content{
+
+        text-align:center;
+
+    }
+
+    .resume-btn{
+
+        display:inline-flex;
+
+        justify-content:center;
+
+    }
+
+}
+
+
+/*============= Mobile =============*/
+
+@media (max-width:767px){
+
+    .resume{
+
+        padding:70px 0;
+
+    }
+
+    .resume-heading h2{
+
+        font-size:30px;
+
+    }
+
+    .resume-heading p{
+
+        font-size:15px;
+
+        line-height:1.8;
+
+    }
+
+    .resume-image img{
+
+        width:280px;
+
+    }
+
+    .resume-content h3{
+
+        font-size:24px;
+
+    }
+
+    .resume-content p{
+
+        font-size:15px;
+
+    }
+
+    .resume-btn{
+
+        width:240px;
+
+        margin:auto;
+
+        justify-content:center;
+
+    }
+
+}
+
+
+/*============= Small Mobile =============*/
+
+@media (max-width:575px){
+
+    .resume{
+
+        padding:60px 0;
+
+    }
+
+    .resume-heading h2{
+
+        font-size:26px;
+
+    }
+
+    .resume-heading p{
+
+        font-size:14px;
+
+    }
+
+    .resume-image img{
+
+        width:230px;
+
+    }
+
+    .resume-btn{
+
+        width:100%;
+
+        max-width:230px;
+
+    }
+
+}
+
+/*==========================================
+            SERVICES SECTION
+==========================================*/
+
+/*============= Laptop =============*/
+
+@media (max-width:1199px){
+
+    .services-section{
+
+        padding:100px 0;
+
+    }
+
+    .service-card{
+
+        padding:35px 25px;
+
+    }
+
+}
+
+
+/*============= Tablet =============*/
+
+@media (max-width:991px){
+
+    .services-section{
+
+        padding:90px 0;
+
+    }
+
+    .services-heading{
+
+        text-align:center;
+
+        margin-bottom:50px;
+
+    }
+
+    .services-heading h2{
+
+        font-size:38px;
+
+    }
+
+    .services-heading p{
+
+        max-width:650px;
+
+        margin:15px auto 0;
+
+    }
+
+    .services-icon{
+
+        width:75px;
+
+        height:75px;
+
+        margin:auto;
+
+    }
+
+    .service-card{
+
+        height:100%;
+
+        padding:30px 25px;
+
+    }
+
+}
+
+
+/*============= Mobile =============*/
+
+@media (max-width:767px){
+
+    .services-section{
+
+        padding:70px 0;
+
+    }
+
+    .services-top{
+
+        height:70px;
+
+    }
+
+    .services-heading h2{
+
+        font-size:30px;
+
+    }
+
+    .services-heading p{
+
+        font-size:15px;
+
+        line-height:1.8;
+
+        padding:0 10px;
+
+    }
+
+    .services-icon{
+
+        width:70px;
+
+        height:70px;
+
+    }
+
+    .services-icon i{
+
+        font-size:28px;
+
+    }
+
+    .service-card{
+
+        padding:28px 20px;
+
+        text-align:center;
+
+    }
+
+    .service-icon-box{
+
+        width:70px;
+
+        height:70px;
+
+        margin:0 auto 20px;
+
+    }
+
+    .service-icon-box i{
+
+        font-size:28px;
+
+    }
+
+    .service-card h3{
+
+        font-size:22px;
+
+    }
+
+    .service-card p{
+
+        font-size:14px;
+
+        line-height:1.8;
+
+    }
+
+}
+
+
+/*============= Small Mobile =============*/
+
+@media (max-width:575px){
+
+    .services-section{
+
+        padding:60px 0;
+
+    }
+
+    .services-heading h2{
+
+        font-size:26px;
+
+    }
+
+    .services-heading p{
+
+        font-size:14px;
+
+    }
+
+    .services-icon{
+
+        width:60px;
+
+        height:60px;
+
+    }
+
+    .services-icon i{
+
+        font-size:24px;
+
+    }
+
+    .service-card{
+
+        padding:25px 18px;
+
+    }
+
+    .service-card h3{
+
+        font-size:20px;
+
+    }
+
+    .service-icon-box{
+
+        width:60px;
+
+        height:60px;
+
+    }
+
+    .service-icon-box i{
+
+        font-size:24px;
+
+    }
+
+}
+
+/*==========================================
+            CONTACT SECTION
+==========================================*/
+
+/*============= Laptop =============*/
+
+@media (max-width:1199px){
+
+    .contact-section{
+
+        padding:100px 0;
+
+    }
+
+}
+
+
+/*============= Tablet =============*/
+
+@media (max-width:991px){
+
+    .contact-section{
+
+        padding:90px 0;
+
+    }
+
+    .contact-heading{
+
+        text-align:center;
+
+        margin-bottom:50px;
+
+    }
+
+    .contact-heading h2{
+
+        font-size:38px;
+
+    }
+
+    .contact-heading p{
+
+        max-width:650px;
+
+        margin:15px auto 0;
+
+    }
+
+    .contact-icon{
+
+        width:75px;
+
+        height:75px;
+
+        margin:auto;
+
+    }
+
+    .contact-card{
+
+        margin-bottom:20px;
+
+    }
+
+    .contact-form{
+
+        margin-top:20px;
+
+    }
+
+}
+
+
+/*============= Mobile =============*/
+
+@media (max-width:767px){
+
+    .contact-section{
+
+        padding:70px 0;
+
+    }
+
+    .contact-top{
+
+        height:70px;
+
+    }
+
+    .contact-heading h2{
+
+        font-size:30px;
+
+    }
+
+    .contact-heading p{
+
+        font-size:15px;
+
+        line-height:1.8;
+
+        padding:0 10px;
+
+    }
+
+    .contact-icon{
+
+        width:70px;
+
+        height:70px;
+
+    }
+
+    .contact-icon i{
+
+        font-size:28px;
+
+    }
+
+    .contact-card{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding:25px 20px;
+
+    }
+
+    .contact-card i{
+
+        margin-bottom:15px;
+
+        font-size:28px;
+
+    }
+
+    .contact-card h4{
+
+        font-size:20px;
+
+    }
+
+    .contact-card p{
+
+        font-size:14px;
+
+    }
+
+    .contact-form{
+
+        margin-top:35px;
+
+    }
+
+    .form-control{
+
+        font-size:15px;
+
+        padding:14px;
+
+    }
+
+    .send-btn{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+}
+
+
+/*============= Small Mobile =============*/
+
+@media (max-width:575px){
+
+    .contact-section{
+
+        padding:60px 0;
+
+    }
+
+    .contact-heading h2{
+
+        font-size:26px;
+
+    }
+
+    .contact-heading p{
+
+        font-size:14px;
+
+    }
+
+    .contact-icon{
+
+        width:60px;
+
+        height:60px;
+
+    }
+
+    .contact-icon i{
+
+        font-size:24px;
+
+    }
+
+    .contact-card{
+
+        padding:20px 15px;
+
+    }
+
+    .contact-card h4{
+
+        font-size:18px;
+
+    }
+
+    .contact-card p{
+
+        font-size:13px;
+
+    }
+
+    .send-btn{
+
+        font-size:15px;
+
+        padding:14px 20px;
+
+    }
+
+}
+
+/*==========================================
+                FOOTER
+==========================================*/
+
+/*============= Laptop =============*/
+
+@media (max-width:1199px){
+
+    .footer{
+
+        padding:80px 0 30px;
+
+    }
+
+}
+
+/*============= Tablet =============*/
+
+@media (max-width:991px){
+
+    .footer{
+
+        padding:70px 0 30px;
+
+        text-align:center;
+
+    }
+
+    .footer-logo{
+
+        font-size:34px;
+
+    }
+
+    .footer-text{
+
+        max-width:500px;
+
+        margin:20px auto;
+
+    }
+
+    .footer-social{
+
+        justify-content:center;
+
+        margin-bottom:25px;
+
+    }
+
+    .footer h4{
+
+        margin-top:20px;
+
+    }
+
+    .footer ul{
+
+        padding-left:0;
+
+    }
+
+    .footer-contact li{
+
+        justify-content:center;
+
+    }
+
+}
+
+/*============= Mobile =============*/
+
+@media (max-width:767px){
+
+    .footer{
+
+        padding:60px 0 25px;
+
+        text-align:center;
+
+    }
+
+    .footer-top{
+
+        height:65px;
+
+    }
+
+    .footer-logo{
+
+        font-size:30px;
+
+    }
+
+    .footer-text{
+
+        font-size:14px;
+
+        line-height:1.8;
+
+        padding:0 10px;
+
+    }
+
+    .footer-social{
+
+        display:flex;
+
+        justify-content:center;
+
+        gap:15px;
+
+        flex-wrap:wrap;
+
+    }
+
+    .footer-social a{
+
+        width:45px;
+
+        height:45px;
+
+        display:flex;
+
+        justify-content:center;
+
+        align-items:center;
+
+    }
+
+    .footer h4{
+
+        margin-top:30px;
+
+        font-size:20px;
+
+    }
+
+    .footer ul{
+
+        padding-left:0;
+
+        list-style:none;
+
+    }
+
+    .footer ul li{
+
+        margin-bottom:12px;
+
+    }
+
+    .footer-contact li{
+
+        display:flex;
+
+        justify-content:center;
+
+        gap:10px;
+
+    }
+
+    .footer-bottom{
+
+        font-size:14px;
+
+        line-height:1.8;
+
+    }
+
+}
+
+/*============= Small Mobile =============*/
+
+@media (max-width:575px){
+
+    .footer{
+
+        padding:50px 0 20px;
+
+    }
+
+    .footer-logo{
+
+        font-size:26px;
+
+    }
+
+    .footer h4{
+
+        font-size:18px;
+
+    }
+
+    .footer-text{
+
+        font-size:13px;
+
+    }
+
+    .footer-bottom{
+
+        font-size:13px;
+
+    }
+
+}

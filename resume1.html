@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laiba Ramzan Resume</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#0f0f0f,#1c1c1c);
+  padding:40px;
+}
+
+/* MAIN */
+.resume{
+  max-width:1200px;
+  margin:auto;
+  background:#fff;
+  border-radius:25px;
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:380px auto;
+  box-shadow:0 25px 70px rgba(0,0,0,0.6);
+}
+
+/* LEFT SIDE */
+.left{
+  background:linear-gradient(180deg,#111,#1a1a1a);
+  color:#fff;
+  padding:50px 35px;
+  text-align:center;
+}
+
+.left img{
+  width:210px;
+  height:210px;
+  border-radius:50%;
+  object-fit:cover;
+  border:2px solid #ff9800;
+  margin-bottom:15px;
+}
+
+.left h1{
+  font-size:40px;
+  margin-bottom: 8px;
+}
+
+.left h3{
+  color:#ff9800;
+  font-weight:400;
+  margin-bottom:25px;
+}
+
+/* TITLE */
+.title{
+  text-align:left;
+  font-size:24px;
+  color:#ff9800;
+  margin:25px 0 15px;
+  border-left:4px solid #ff9800;
+  padding-left:10px;
+  font-weight: 500;
+}
+
+/* CONTACT */
+.left p{
+  display:flex;
+  align-items:center;
+  gap:12px;              
+  text-align:left;
+  font-size:15px;
+  margin:12px 0;
+  padding:12px 14px;
+  background:#1f1f1f;
+  border-radius:10px;
+  color:#ddd;
+  transition:0.3s;
+}
+
+/* HOVER EFFECT */
+.left p:hover{
+  background:#2a2a2a;
+  transform:translateX(5px);
+}
+
+/* ICON STYLE */
+.left p i{
+  color:#ff9800;
+  width:20px;            
+  text-align:center;
+  font-size:16px;
+}
+
+/* SKILLS */
+.skill{
+  text-align:left;
+  margin:18px 0;
+  font-size:14px;
+  padding:12px;
+  background:#1f1f1f;
+  border-radius:10px;
+}
+
+/* LANGUAGES SIMPLE BOX */
+.lang-simple{
+  background:#1f1f1f;
+  padding:15px;
+  border-radius:10px;
+  margin-top:10px;
+}
+
+/* EACH LINE */
+.lang-simple p{
+  color:#ddd;
+  font-size:14px;
+  margin:8px 0;
+  padding:10px;
+  background:#2a2a2a;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+/* HOVER EFFECT */
+.lang-simple p:hover{
+  background:#ff9800;
+  color:#111;
+  transform:translateX(5px);
+}
+
+/* WEBSITE LINK BOX */
+.website-link{
+  display:block;
+  margin-top:10px;
+  padding:12px 15px;
+  background:linear-gradient(90deg,#ff9800,#ff5722);
+  color:#fff;
+  text-decoration:none;
+  border-radius:10px;
+  font-size:14px;
+  text-align:left;
+  transition:0.3s;
+  font-weight:bold;
+}
+
+/* HOVER EFFECT */
+.website-link:hover{
+  background:#fff;
+  color:#111;
+  transform:translateX(5px);
+}
+
+.bar{
+  height:10px;
+  background:#2c2c2c;
+  border-radius:20px;
+  overflow:hidden;
+  margin-top:8px;
+}
+
+.fill{
+  height:100%;
+  background:linear-gradient(90deg,#ff9800,#ff5722);
+}
+
+/* RIGHT SIDE */
+.right{
+  padding:50px;
+}
+
+/* SECTION */
+.section{
+  margin-bottom:35px;
+}
+
+.section h2{
+  font-size:24px;
+  color:#111111;
+  border-left:5px solid #ff9800;
+  padding-left:12px;
+  margin-bottom:15px;
+}
+
+.section p{
+  color:#111111;
+  font-size:17px;
+  line-height:1.8;
+}
+
+/* BOX */
+.box{
+  padding:18px;
+  margin-bottom:12px;
+  background:#e6e3e3;
+  border-left:4px solid #ff9800;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.box:hover{
+  transform:translateX(6px);
+  background:#fff3e0;
+}
+
+.box h4{
+  font-size:18px;
+  color:#111111;
+}
+
+.box span{
+  font-size:16px;
+  color:#ff9800;
+  font-weight: bold;
+  margin-top: 8px;
+  display: inline-block;
+}
+
+.box p{
+  margin-top:6px;
+  font-size:16px;
+  color:#111111;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .resume{
+    grid-template-columns:1fr;
+  }
+  .right{
+    padding:30px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="resume">
+
+<!-- LEFT -->
+<div class="left">
+
+<img src="../images/resume1.jpeg" >
+
+<h1>Laiba Ramzan</h1>
+<h3>Web Developer</h3>
+
+<h2 class="title">Contact</h2>
+<p><i class="fa fa-phone"></i> +92 342 1614651</p>
+<p><i class="fa fa-envelope"></i> laibaram621@gmail.com</p>
+<p><i class="fa fa-location-dot"></i> Mughalpura, Lahore</p>
+
+<h2 class="title">Skills</h2>
+
+<div class="skill">HTML / CSS
+<div class="bar"><div class="fill" style="width:95%"></div></div>
+</div>
+
+<div class="skill">JavaScript / jQuery
+<div class="bar"><div class="fill" style="width:90%"></div></div>
+</div>
+
+<div class="skill">Bootstrap / Responsive
+<div class="bar"><div class="fill" style="width:85%"></div></div>
+</div>
+
+<div class="skill">PHP / Laravel
+<div class="bar"><div class="fill" style="width:80%"></div></div>
+</div>
+
+<div class="skill">MySQL Database
+<div class="bar"><div class="fill" style="width:75%"></div></div>
+</div>
+
+<h2 class="title">Languages</h2>
+
+<div class="lang-simple">
+  <p>✔ English</p>
+  <p>✔ Urdu</p>
+</div>
+
+<!-- WEBSITE LINK HERE -->
+<h2 class="title">Website</h2>
+
+<a href="https://musical-jerrilyn-2q62031m.dcms.site/" target="_blank" class="website-link">
+   Visit My Website
+</a>
+
+</div>
+
+<!-- RIGHT -->
+<div class="right">
+
+<div class="section">
+<h2>About Me</h2>
+<p>
+I am <span style="color:#ff6b00; font-weight:bold;">Laiba Ramzan</span> — a passionate Web Developer with expertise in building responsive, modern, and user-friendly websites with clean UI and strong functionality.
+</p>
+</div>
+
+<!-- EXPERIENCE -->
+<div class="section">
+<h2>Experience</h2>
+
+<div class="box">
+<h4>Frontend Developer</h4>
+<span>2025 - Present | 1 Year Experience</span>
+<p>
+Developed responsive UI websites using HTML, CSS, Bootstrap, JavaScript, and jQuery with focus on modern design and user experience.
+</p>
+</div>
+
+<div class="box">
+<h4>Web Developer</h4>
+<span>2025 - Present</span>
+<p>
+Built business websites, landing pages, login systems, and portfolio websites with clean and structured code.
+</p>
+</div>
+
+</div>
+
+<!-- EDUCATION -->
+<div class="section">
+<h2>Education</h2>
+
+<div class="box">
+<h4>Matric (Science)</h4>
+<span>2018 - 2020</span>
+<p>Completed Matric in Science with strong foundation in Computer and Mathematics.</p>
+</div>
+
+<div class="box">
+<h4>Intermediate (ICS)</h4>
+<span>2020 - 2022</span>
+<p>Studied Computer Science, Programming Fundamentals and Web Development basics.</p>
+</div>
+
+<div class="box">
+<h4>BS Computer Science</h4>
+<span>University of Lahore</span>
+<p>Currently studying Software Engineering, Web Development and Database Systems.</p>
+</div>
+
+</div>
+
+<div class="section">
+<h2>Projects</h2>
+
+<div class="box">
+<p>✔ Portfolio Website</p>
+<p>✔ Calculator App</p>
+<p>✔ To-Do List</p>
+<p>✔ Login Form System</p>
+<p>✔ Landing Page</p>
+</div>
+
+</div>
+
+</body>
+</html>

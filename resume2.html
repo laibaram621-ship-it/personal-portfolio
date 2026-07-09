@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Laiba Ramzan - Resume</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:#eef2f7;
+}
+
+/* MAIN */
+.resume-container{
+  display:flex;
+  max-width:1200px;
+  margin:60px auto;
+  background:#fff;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 25px 60px rgba(0,0,0,0.12);
+}
+
+/* LEFT SIDE */
+.left{
+  width:32%;
+  background: linear-gradient(180deg, #1b1f36, #2b2f4b);
+  color:#fff;
+  padding:45px 30px;
+}
+
+/* PROFILE */
+.profile{
+  text-align:center;
+  padding-bottom:25px;
+  border-bottom:1px solid rgba(255,255,255,0.1);
+  margin-bottom:25px;
+}
+
+.profile img{
+  width:200px;
+  height:200px;
+  border-radius:50%;
+  object-fit:cover;
+  border:2px solid #ff7a00;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+  transition:0.3s;
+}
+
+.profile img:hover{
+  transform:scale(1.07);
+}
+
+.profile h2{
+  margin-top:15px;
+  font-size:24px;
+}
+
+.profile p{
+  color:#cfd3ff;
+  font-size:15px;
+}
+
+/* LEFT BOXES */
+.left .section{
+  background: rgba(255,255,255,0.05);
+  padding:18px 15px;
+  border-radius:12px;
+  margin-bottom:18px;
+  transition:0.3s;
+  backdrop-filter: blur(6px);
+}
+
+.left .section:hover{
+  transform:translateY(-3px);
+  background: rgba(255,255,255,0.08);
+}
+
+.left .section h3{
+  font-size:18px;
+  margin-bottom:10px;
+  color:#ffb347;
+  border-left:4px solid #ff7a00;
+  padding-left:10px;
+}
+
+.left .section p,
+.left .section a{
+  font-size:15px;
+  color:#d1d5ff;
+  margin:6px 0;
+  text-decoration:none;
+  display:block;
+}
+
+.left .section p{
+  position:relative;
+  padding-left:18px;
+}
+
+.left .section p::before{
+  content:"•";
+  color:#ff7a00;
+  position:absolute;
+  left:0;
+  font-size:18px;
+}
+
+/* RIGHT SIDE */
+.right{
+  width:68%;
+  padding:50px;
+  background:#fafbff;
+}
+
+/* RIGHT SECTIONS */
+.right .section{
+  background:#dfdfdf;
+  padding:25px;
+  margin-bottom:25px;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.06);
+  transition:0.3s;
+  border-left:5px solid #ff7a00;
+}
+
+.right .section:hover{
+  transform:translateY(-5px);
+  box-shadow:0 15px 35px rgba(0,0,0,0.1);
+}
+
+.right h3{
+  font-size:20px;
+  margin-bottom:12px;
+  color:#1f2235;
+  padding-left:12px;
+}
+
+.right p, 
+.right li{
+  font-size:16px;
+  color:#555;
+  line-height:1.9;
+}
+
+ul{
+  padding-left:20px;
+}
+
+/* BUTTON CENTER */
+.btn-center{
+  text-align:center;
+  margin-top:10px;
+}
+
+/* PREMIUM BUTTON */
+.btn{
+  display:inline-block;
+  padding:14px 38px;
+  background: linear-gradient(135deg, #ff9800, #ff7a00);
+  color:#fff;
+  text-decoration:none;
+  border-radius:40px;
+  margin:10px;
+  font-weight:600;
+  font-size:15px;
+  border:none;
+  cursor:pointer;
+  letter-spacing:0.5px;
+  box-shadow:0 8px 20px rgba(255,122,0,0.35);
+  transition: all 0.3s ease;
+}
+
+.btn:hover{
+  transform:translateY(-3px) scale(1.03);
+  box-shadow:0 12px 30px rgba(255,122,0,0.45);
+  background: linear-gradient(135deg, #ff7a00, #ff9800);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .resume-container{
+    flex-direction:column;
+  }
+  .right{
+    padding:30px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="resume-container">
+
+  <!-- LEFT -->
+  <div class="left">
+
+    <div class="profile">
+      <img src="../images/resume2.jpeg" alt="Profile">
+      <h2>LAIBA RAMZAN</h2>
+      <p>Graphic Designer</p>
+    </div>
+
+    <div class="section">
+      <h3>Contact</h3>
+      <p>Mughalpura, Lahore</p>
+      <p>0342-1614651</p>
+      <p>laibaram621@gmail.com</p>
+    </div>
+
+    <div class="section">
+      <h3>Education</h3>
+      <p>Bachelor of Computer Science</p>
+      <p>Intermediate (ICS – Physics)</p>
+      <p>Matriculation (Computer Science)</p>
+    </div>
+
+    <div class="section">
+      <h3>Portfolio</h3>
+      <a href="https://musical-jerrilyn-2q62031m.dcms.site/" target="_blank">
+        View Portfolio
+      </a>
+    </div>
+
+    <div class="section">
+      <h3>Languages</h3>
+      <p> Urdu </p>
+      <p> English </p>
+    </div>
+
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+
+    <div class="section">
+      <h3>About Me</h3>
+      <p>
+        I am Laiba Ramzan, a creative Web & Graphic Designer passionate about
+        building modern, responsive and user-friendly websites. I focus on clean UI,
+        strong visuals, and professional digital experiences.
+      </p>
+    </div>
+
+    <div class="section">
+      <h3>Objective</h3>
+      <p>
+        Creative Graphic Designer with strong design sense and passion for modern visuals,
+        branding, and user-focused design solutions.
+      </p>
+    </div>
+
+    <div class="section">
+      <h3>Skills</h3>
+      <ul>
+        <li>Communication Skills</li>
+        <li>Team Work</li>
+        <li>HTML, CSS, JS Basics</li>
+        <li>Photoshop / Illustrator / Canva</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h3>Experience</h3>
+      <p><b>Graphic Designer</b> - Creative Vision Studio</p>
+      <p>Designed logos, posters, social media posts and branding materials.</p>
+    </div>
+
+    <div class="btn-center">
+      <button class="btn" onclick="window.print()">Download PDF</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function downloadCV(){
+  window.print();
+}
+</script>
+
+</body>
+</html>
